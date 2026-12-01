@@ -1,0 +1,82 @@
+[
+  {
+    "name": "DEMO Alloy A",
+    "category": "metal alloy",
+    "applications": ["orthopedic", "dental"],
+    "strengthBasis": "yield",
+    "properties": { "yieldStrengthMPa": 900, "elasticModulusGPa": 110, "corrosionResistance": 9, "biocompatibility": 8, "costTier": 4 },
+    "provenance": {
+      "yieldStrengthMPa": { "sourceIndex": 0, "note": "synthetic" },
+      "elasticModulusGPa": { "sourceIndex": 0, "note": "synthetic" },
+      "corrosionResistance": { "sourceIndex": 0, "note": "synthetic" },
+      "biocompatibility": { "sourceIndex": 0, "note": "synthetic" },
+      "costTier": { "sourceIndex": 0, "note": "synthetic" }
+    },
+    "sources": [{ "title": "SYNTHETIC TEST DATA - not real", "note": "Used only to develop and test the software" }],
+    "isDemo": true
+  },
+  {
+    "name": "DEMO Alloy B",
+    "category": "metal alloy",
+    "applications": ["orthopedic"],
+    "strengthBasis": "yield",
+    "properties": { "yieldStrengthMPa": 300, "elasticModulusGPa": 200, "corrosionResistance": 6, "biocompatibility": 6, "costTier": 1 },
+    "provenance": {
+      "yieldStrengthMPa": { "sourceIndex": 0, "note": "synthetic" },
+      "elasticModulusGPa": { "sourceIndex": 0, "note": "synthetic" },
+      "corrosionResistance": { "sourceIndex": 0, "note": "synthetic" },
+      "biocompatibility": { "sourceIndex": 0, "note": "synthetic" },
+      "costTier": { "sourceIndex": 0, "note": "synthetic" }
+    },
+    "sources": [{ "title": "SYNTHETIC TEST DATA - not real", "note": "Used only to develop and test the software" }],
+    "isDemo": true
+  },
+  {
+    "name": "DEMO Polymer C",
+    "category": "polymer",
+    "applications": ["orthopedic", "dental"],
+    "strengthBasis": "yield",
+    "properties": { "yieldStrengthMPa": 100, "elasticModulusGPa": 4, "corrosionResistance": 8, "biocompatibility": 8, "costTier": 3 },
+    "provenance": {
+      "yieldStrengthMPa": { "sourceIndex": 0, "note": "synthetic" },
+      "elasticModulusGPa": { "sourceIndex": 0, "note": "synthetic" },
+      "corrosionResistance": { "sourceIndex": 0, "note": "synthetic" },
+      "biocompatibility": { "sourceIndex": 0, "note": "synthetic" },
+      "costTier": { "sourceIndex": 0, "note": "synthetic" }
+    },
+    "sources": [{ "title": "SYNTHETIC TEST DATA - not real", "note": "Used only to develop and test the software" }],
+    "isDemo": true
+  },
+  {
+    "name": "DEMO Ceramic D",
+    "category": "ceramic",
+    "applications": ["dental"],
+    "strengthBasis": "flexural",
+    "properties": { "yieldStrengthMPa": 400, "elasticModulusGPa": 90, "corrosionResistance": 10, "biocompatibility": 9, "costTier": 2 },
+    "provenance": {
+      "yieldStrengthMPa": { "sourceIndex": 0, "note": "synthetic" },
+      "elasticModulusGPa": { "sourceIndex": 0, "note": "synthetic" },
+      "corrosionResistance": { "sourceIndex": 0, "note": "synthetic" },
+      "biocompatibility": { "sourceIndex": 0, "note": "synthetic" },
+      "costTier": { "sourceIndex": 0, "note": "synthetic" }
+    },
+    "sources": [{ "title": "SYNTHETIC TEST DATA - not real", "note": "Used only to develop and test the software" }],
+    "isDemo": true
+  },
+  {
+    "name": "DEMO Composite E",
+    "category": "composite",
+    "applications": ["orthopedic"],
+    "strengthBasis": "ultimate-tensile",
+    "properties": { "yieldStrengthMPa": 250, "elasticModulusGPa": 20, "corrosionResistance": 8, "biocompatibility": 7, "costTier": 5 },
+    "provenance": {
+      "yieldStrengthMPa": { "sourceIndex": 0, "note": "synthetic" },
+      "elasticModulusGPa": { "sourceIndex": 0, "note": "synthetic" },
+      "corrosionResistance": { "sourceIndex": 0, "note": "synthetic" },
+      "biocompatibility": { "sourceIndex": 0, "note": "synthetic" },
+      "costTier": { "sourceIndex": 0, "note": "synthetic" }
+    },
+    "sources": [{ "title": "SYNTHETIC TEST DATA - not real", "note": "Used only to develop and test the software" }],
+    "isDemo": true
+  }
+]

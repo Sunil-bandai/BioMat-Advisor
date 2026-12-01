@@ -1,0 +1,42 @@
+{
+  "name": "biomat-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "BioMat Advisor - Express API",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "seed-admin": "node scripts/seed-admin.js",
+    "test": "node --test tests/auth.smoke.test.js",
+    "validate-materials": "node scripts/validate-materials.js",
+    "seed-materials": "node scripts/seed-materials.js",
+    "import-new-dataset": "node scripts/import-new-dataset.js",
+    "seed-demo": "node scripts/seed-materials.js --demo",
+    "purge-demo": "node scripts/seed-materials.js --purge-demo",
+    "sync-indexes": "node scripts/sync-indexes.js",
+    "test-models": "node --test tests/material.model.test.js",
+    "test-materials": "node --env-file=.env --test tests/materials.smoke.test.js",
+    "test-selections": "node --env-file=.env --test tests/selections.smoke.test.js",
+    "test-compare": "node --env-file=.env --test tests/compare.smoke.test.js",
+    "test-suppliers": "node --env-file=.env --test tests/suppliers.smoke.test.js",
+    "test-hardening": "node --env-file=.env --test tests/hardening.smoke.test.js",
+    "test-all": "npm run test-models && npm run test && npm run test-materials && npm run test-selections && npm run test-compare && npm run test-suppliers && npm run test-hardening"
+  },
+  "engines": {
+    "node": ">=20.6"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "csv-parse": "^5.6.0",
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.0",
+    "morgan": "^1.10.0",
+    "zod": "^3.24.0"
+  }
+}

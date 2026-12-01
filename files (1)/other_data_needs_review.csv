@@ -1,0 +1,41 @@
+source,material,property,value,unit,data_type,why_not_in_main_csv
+Peter et al. 2024 Cureus 16(5):e60582,Titanium (unspecified),fatigue_cycles_to_failure,1010000,cycles,measured,[CHECK-LOW] unit is cycles not MPa; SD 95000; paper has placeholder instrument names
+Peter et al. 2024 Cureus 16(5):e60582,Zirconia (dental implant),fatigue_cycles_to_failure,820000,cycles,measured,[CHECK-LOW] unit is cycles not MPa; SD 75000
+Peter et al. 2024 Cureus 16(5):e60582,Dental ceramic (type not stated),fatigue_cycles_to_failure,590000,cycles,measured,[CHECK-LOW] unit is cycles not MPa; SD 65000
+Peter et al. 2024 Cureus 16(5):e60582,Titanium (unspecified),colour_change_deltaE,2.6,dE,measured,esthetic property not among the five criteria; SD 0.3
+Peter et al. 2024 Cureus 16(5):e60582,Zirconia (dental implant),colour_change_deltaE,1.7,dE,measured,esthetic property not among the five criteria; SD 0.2
+Peter et al. 2024 Cureus 16(5):e60582,Dental ceramic (type not stated),colour_change_deltaE,4.1,dE,measured,esthetic property not among the five criteria; SD 0.4
+Peter et al. 2024 Cureus 16(5):e60582,Titanium (unspecified),translucency_TP,7.5,percent,measured,esthetic property; SD 1.2
+Peter et al. 2024 Cureus 16(5):e60582,Zirconia (dental implant),translucency_TP,11.8,percent,measured,esthetic property; SD 1.8
+Peter et al. 2024 Cureus 16(5):e60582,Dental ceramic (type not stated),translucency_TP,15.3,percent,measured,esthetic property; SD 1.7
+Peter et al. 2024 Cureus 16(5):e60582,Titanium (unspecified),surface_roughness_Ra,0.6,um,measured,optional extra criterion; SD 0.15
+Peter et al. 2024 Cureus 16(5):e60582,Zirconia (dental implant),surface_roughness_Ra,0.28,um,measured,optional extra criterion; SD 0.04
+Peter et al. 2024 Cureus 16(5):e60582,Dental ceramic (type not stated),surface_roughness_Ra,0.85,um,measured,optional extra criterion; SD 0.15
+Saini et al. 2023 BMC Oral Health 23:958,Titanium (single crystal model),elastic_modulus_Hill,76.621,GPa,computed_DFT,computed value for an ideal crystal; do not mix with experimental data
+Saini et al. 2023 BMC Oral Health 23:958,Ti-Al-2V alloy (model),elastic_modulus_Hill,248.83,GPa,computed_DFT,computed; far above experimental Ti-6Al-4V (110-120 GPa) so not usable for ranking
+Saini et al. 2023 BMC Oral Health 23:958,Zirconia (model),elastic_modulus_Hill,459.1,GPa,computed_DFT,computed; experimental values are about 205-210 GPa
+Valencia-Nino et al. 2026 Technologies 14(10):687,Cortical bone,elastic_modulus,13.7,GPa,model_input,FE model assumption (13700 MPa) not a measurement; Poisson 0.30
+Valencia-Nino et al. 2026 Technologies 14(10):687,Trabecular bone D2,elastic_modulus,1.37,GPa,model_input,FE model assumption
+Valencia-Nino et al. 2026 Technologies 14(10):687,Trabecular bone D3,elastic_modulus,0.7,GPa,model_input,FE model assumption
+Valencia-Nino et al. 2026 Technologies 14(10):687,Trabecular bone D4,elastic_modulus,0.35,GPa,model_input,FE model assumption
+Valencia-Nino et al. 2026 Technologies 14(10):687,Ti-6Al-4V bar,elastic_modulus,110,GPa,model_input,FE model assumption; matches other sources
+Valencia-Nino et al. 2026 Technologies 14(10):687,Co-Cr bar,elastic_modulus,210,GPa,model_input,FE model assumption; matches Osuchukwu 2021
+Valencia-Nino et al. 2026 Technologies 14(10):687,Zirconia bar,elastic_modulus,200,GPa,model_input,FE model assumption
+Valencia-Nino et al. 2026 Technologies 14(10):687,PEEK bar,elastic_modulus,4,GPa,model_input,FE model assumption; matches Jana 2024
+Azmat et al. 2023 Crystals 13:467,Ti5Sn5Nb vs Ti6Al4V,elastic_modulus_change,-31,percent,measured_nanoindentation,[CHECK-HIGH] relative value only; absolute moduli not readable from extracted text
+Azmat et al. 2023 Crystals 13:467,Ti5Sn5Nb vs Ti6Al4V,hardness_change,+72,percent,measured_nanoindentation,[CHECK-HIGH] hardness printed as 3899/2264/3446 GPa which is not plausible; unit error in paper
+Azmat et al. 2023 Crystals 13:467,Ti5Sn / Ti5Sn5Nb / Ti6Al4V,sintered_density,76 / 88 / 91,printed as g/cm3,measured,[CHECK-HIGH] almost certainly percent of theoretical density; unit error in paper
+Azmat et al. 2023 Crystals 13:467,Ti5Sn / Ti5Sn5Nb / Ti6Al4V,Ecorr in SBF,-0.161 / -0.171 / -0.21,V,measured,corrosion evidence for rubric: Ti5Sn best then Ti5Sn5Nb then Ti6Al4V; Icorr printed as negative numbers so unclear
+Hybasek et al. 2020 Mater Res Express 7:015403,Ti-25Nb-4Ta-4/6/8/10Sn,OCP in saline pH 4.2 with 200 ppm F,-0.46 / -0.51 / -0.54 / -0.44,V vs SSCE,measured,corrosion evidence: cp-Ti fell to -1.00 V (active corrosion) while the alloys stayed passive
+Hybasek et al. 2020 Mater Res Express 7:015403,Ti-25Nb-4Ta-xSn alloys,cytotoxicity L929 extract,above 70 percent of control,percent metabolic activity,measured,biocompatibility evidence for rubric (ISO 10993-5 limit is 70 percent)
+Zhang et al. 2020 Regen Biomater 7(1):119-127,Ti-5/10/15/20/25Nb and cp-Ti,metal ion release in artificial saliva 28 days,below 0.06,ug/ml,measured,corrosion evidence for rubric: below detection limit for all groups
+Baltatu et al. 2019 Rev Chim 70(4):1302,Ti-13Nb-13Zr,hemolytic index,0.30,index,measured,biocompatibility evidence (below 2 means non-hemolytic per ASTM F756); SD 0.08
+Elicit summary (new.pdf) citing Etemad et al.,Ti-37.5Nb-4.5Zr cold rolled,yield / tensile / modulus,1050 / 1340 / 40.5,MPa / MPa / GPa,unverified_secondary,original paper not provided; Elicit text may mis-assign values; verify first
+Elicit summary (new.pdf) citing Etemad et al.,Ti-37.5Nb-4.5Zr annealed 700C,yield / tensile / modulus,750 / 1050 / 44.0,MPa / MPa / GPa,unverified_secondary,original paper not provided
+Elicit summary (new.pdf) citing Tong et al.,Ti-24Nb-38Zr-2Mo (+/- Sc),yield / ultimate / modulus,780 / 809 / 65.4,MPa / MPa / GPa,unverified_secondary,original paper not provided
+Elicit summary (new.pdf) citing Luo et al.,316L SLM as printed,modulus / tensile / hardness,214.2 / 730 / 247,GPa / MPa / HV,unverified_secondary,original paper not provided; modulus above the usual 190-200 GPa
+Elicit summary (new.pdf) citing Ali et al.,316L after PBS exposure,yield change / tensile change,-7.1 / -4.8,percent,unverified_secondary,original paper not provided
+Elicit summary (new.pdf) citing Mishra et al.,Co-Cr (cast vs new grade),fatigue strength at 10 million cycles,207 (cast) / 241-345 (new grade),MPa,unverified_secondary,original paper not provided
+Elicit summary (new.pdf),HA-ZrO2 dental ceramics,flexural strength / hardness,598+/-65 vs 442+/-31 / 9.7 vs 9.5,MPa / GPa,unverified_secondary,original paper not provided
+Elicit summary (new.pdf) citing Dalal et al.,CoCrMo particles,cell viability,reduced by more than 50 percent at 50 particles per cell,percent,unverified_secondary,biocompatibility evidence for rubric; original not provided
+Elicit summary (new.pdf),316L implant prototype,viable cells in cytotoxicity test,83.7-87.5,percent,unverified_secondary,biocompatibility evidence for rubric; original not provided

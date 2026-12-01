@@ -1,0 +1,729 @@
+[
+  {
+    "name": "316L stainless steel",
+    "category": "metal alloy",
+    "applications": [
+      "dental",
+      "orthopedic"
+    ],
+    "strengthBasis": "ultimate-tensile",
+    "properties": {
+      "yieldStrengthMPa": 451.45,
+      "elasticModulusGPa": 187.5,
+      "corrosionResistance": 3,
+      "biocompatibility": 4,
+      "costTier": 1
+    },
+    "provenance": {
+      "yieldStrengthMPa": {
+        "sourceIndex": 0,
+        "note": "Extracted metric: ultimate-tensile. Evidence: On the other hand, the tensile strength decreased to 297.40 MPa for the alloy containing 0.25 wt.% boron and 2 wt.% titanium additions compared to a tensile strength of 572.50 MPa for pure SS."
+      },
+      "elasticModulusGPa": {
+        "sourceIndex": 1,
+        "note": "Evidence: In this study, the anisotropic tensile properties of selective laser-melted stainless steel (1.4404, 316L) are investigated: the Young's modulus ranged from 148 to 227 GPa, the ultimate tensile strength from 512 to 699 MPa, and the breaking elongation ranged, respectively, from 12% to 43%."
+      },
+      "corrosionResistance": {
+        "sourceIndex": 3,
+        "note": "Score 3/5 | Basis: heuristic reference prior (no corrosion evidence in retrieved text)"
+      },
+      "biocompatibility": {
+        "sourceIndex": 2,
+        "note": "Score 4/5 | Basis: keyword evidence (+2/-0) adjusting reference prior 3 | Evidence: It provides a low-cost solution with ample mechanical properties, corrosion resistance, and biocompatibility compared to its counterpart materials."
+      },
+      "costTier": {
+        "sourceIndex": 2,
+        "note": "Score 1/5 | Basis: keyword evidence (low 2/high 0) adjusting reference prior 1 | Evidence: It provides a low-cost solution with ample mechanical properties, corrosion resistance, and biocompatibility compared to its counterpart materials."
+      }
+    },
+    "sources": [
+      {
+        "title": "Study on Mechanism of Structure Angle on Microstructure and Properties of SLM-Fabricated 316L Stainless Steel",
+        "url": "https://doi.org/10.3389/fbioe.2021.778332",
+        "doi": "10.3389/fbioe.2021.778332",
+        "note": "Authors: Xiaofeng Li, Denghao Yi, Xiaoyu Wu, Jinfang Zhang, Xiaohui Yang, Zixuan Zhao, Jianhong Wang, Bin Liu; Year: 2021; Source: OpenAlex"
+      },
+      {
+        "title": "On the Anisotropic Mechanical Properties of Selective Laser-Melted Stainless Steel",
+        "url": "https://doi.org/10.3390/ma10101136",
+        "doi": "10.3390/ma10101136",
+        "note": "Authors: Leonhard Hitzler, Johann Hirsch, Burkhard Heine, Markus Merkel, Wayne Hall, Andreas Ö Öchsner; Year: 2017; Source: OpenAlex"
+      },
+      {
+        "title": "Microstructure and Mechanical Properties of Modified 316L Stainless Steel Alloy for Biomedical Applications Using Powder Metallurgy",
+        "url": "https://doi.org/10.3390/ma15082822",
+        "doi": "10.3390/ma15082822",
+        "note": "Authors: Sadaqat Ali, Muhammad Irfan, Usama Muhammad Niazi, Ahmad Majdi Abdul Rani, Ahmad Rashedi, Saifur Rahman, Muhammad Kamal Asif Khan, Mabkhoot Alsaiari; Year: 2022; Source: OpenAlex"
+      },
+      {
+        "title": "Inhibition of Bacterial Adhesion on Nanotextured Stainless Steel 316L by Electrochemical Etching",
+        "url": "https://doi.org/10.1021/acsbiomaterials.7b00544",
+        "doi": "10.1021/acsbiomaterials.7b00544",
+        "note": "Authors: Yeongseon Jang, Won Tae Choi, Christopher T. Johnson, Andrés J. García, Preet Mohinder Singh, Victor Breedveld, Dennis W. Hess, Julie A. Champion; Year: 2017; Source: OpenAlex"
+      }
+    ],
+    "isDemo": false
+  },
+  {
+    "name": "Alumina",
+    "category": "ceramic",
+    "applications": [
+      "orthopedic",
+      "dental"
+    ],
+    "strengthBasis": "compressive",
+    "properties": {
+      "yieldStrengthMPa": 153,
+      "elasticModulusGPa": 52.22,
+      "corrosionResistance": 5,
+      "biocompatibility": 5,
+      "costTier": 2
+    },
+    "provenance": {
+      "yieldStrengthMPa": {
+        "sourceIndex": 0,
+        "note": "Extracted metric: compressive. Evidence: A hybrid composite of Mg alloy with 5 wt.% Al2O3 and 10 wt.% HAP displayed 153 MPa compressive strength, 1.37 mm/year corrosion resistance and bioactivity with a CA:P ratio of 1:1.55 and appears to be the most promising biodegradable implant material tested."
+      },
+      "elasticModulusGPa": {
+        "sourceIndex": 1,
+        "note": "Evidence: With a Young's modulus of 52.22 GPa and a mean compressive strength of 1026.40 MPa, the results demonstrated the material's ability to withstand severe mechanical stress in dental applications."
+      },
+      "corrosionResistance": {
+        "sourceIndex": 2,
+        "note": "Score 1/5 | Basis: corrosion rate 1.37 mm/year | Evidence: A hybrid composite of Mg alloy with 5 wt.% Al2O3 and 10 wt.% HAP displayed 153 MPa compressive strength, 1.37 mm/year corrosion resistance and bioactivity with a CA:P ratio of 1:1.55 and appears to be the most promising biodegradable implant"
+      },
+      "biocompatibility": {
+        "sourceIndex": 1,
+        "note": "Score 5/5 | Basis: keyword evidence (+3/-0) adjusting reference prior 5 | Evidence: Considering the necessity for a biodegradable implant alloy with good biocompatibility and mechanical strength, dual ceramic particles of HAP and Al2O3 were added to Mg-Zn alloy to produce a new hybrid composite usin"
+      },
+      "costTier": {
+        "sourceIndex": 0,
+        "note": "Score 2/5 | Basis: heuristic reference prior (no cost evidence in retrieved text)"
+      }
+    },
+    "sources": [
+      {
+        "title": "The Potential of Hydroxyapatite-Alumina Composites for Artificial Bone Implant",
+        "url": "https://doi.org/10.18576/ijtfst/130201",
+        "doi": "10.18576/ijtfst/130201",
+        "note": "Authors: Yuli Yetri, Ikhsan Ikhsan, Jon Affi, Gunawarman Gunawarman, Yuli Panca Asmara; Year: 2024; Source: OpenAlex"
+      },
+      {
+        "title": "Compression behavior of Alumina (Al2O3) Ceramic for Bio-inspired 3D-printed dental implants",
+        "url": "https://doi.org/10.1201/9781003677895-184",
+        "doi": "10.1201/9781003677895-184",
+        "note": "Authors: Emmanuel Munenge, Winnie Mtetwa, Harry Ngwangwa, Thanyani Pandelani, L. Lebea; Year: 2025; Source: OpenAlex"
+      },
+      {
+        "title": "The Influence of Hydroxyapatite and Alumina Particles on the Mechanical Properties and Corrosion Behavior of Mg-Zn Hybrid Composites for Implants",
+        "url": "https://doi.org/10.3390/ma14216246",
+        "doi": "10.3390/ma14216246",
+        "note": "Authors: Rashid Nazirah, Zuhailawati Hussain, M. Hazwani, Tuti Katrina Abdullah, Ismail Azzura, Brij Kumar Dhindaw; Year: 2021; Source: OpenAlex"
+      },
+      {
+        "title": "Effect of Titania Addition on Mechanical Properties and Wear Behavior of Alumina-10 wt.% Tricalcium Phosphate Ceramics as Coating for Orthopedic Implant",
+        "url": "https://doi.org/10.5772/intechopen.99253",
+        "doi": "10.5772/intechopen.99253",
+        "note": "Authors: Rachida Barkallah, Rym Taktak, Noamen Guermazi, Jamel Bouaziz; Year: 2022; Source: OpenAlex"
+      },
+      {
+        "title": "Mechanical and Biological Characterization of PMMA/Al2O3 Composites for Dental Implant Abutments",
+        "url": "https://doi.org/10.3390/polym15153186",
+        "doi": "10.3390/polym15153186",
+        "note": "Authors: Ilaria Roato, Tullio Genova, Donatella Duraccio, Federico Alessandro Ruffinatti, Diletta Isabella Zanin Venturini, Mattia Di Maro, Alessandro Mosca Balma, Riccardo Pedraza; Year: 2023; Source: OpenAlex"
+      }
+    ],
+    "isDemo": false
+  },
+  {
+    "name": "CoCrMo alloy",
+    "category": "metal alloy",
+    "applications": [
+      "dental"
+    ],
+    "strengthBasis": "ultimate-tensile",
+    "properties": {
+      "yieldStrengthMPa": 905,
+      "elasticModulusGPa": 68.5,
+      "corrosionResistance": 4,
+      "biocompatibility": 3,
+      "costTier": 2
+    },
+    "provenance": {
+      "yieldStrengthMPa": {
+        "sourceIndex": 0,
+        "note": "Extracted metric: ultimate-tensile. Evidence: Relative density of 95.4%/ 85.6%, hardness values near 400HV/ 350HV and UTS of 905MPa/ 780MPa were measured for SLM and CAD/CAM specimens, respectively."
+      },
+      "elasticModulusGPa": {
+        "sourceIndex": 1,
+        "note": "Evidence: The FEA give prediction for effective elastic modulus of 3 GPa to 4.8 GPa for diamond type and range of 6 GPa to 29 GPa for square type."
+      },
+      "corrosionResistance": {
+        "sourceIndex": 2,
+        "note": "Score 4/5 | Basis: heuristic reference prior (no corrosion evidence in retrieved text)"
+      },
+      "biocompatibility": {
+        "sourceIndex": 0,
+        "note": "Score 3/5 | Basis: heuristic reference prior (no biocompatibility evidence in retrieved text)"
+      },
+      "costTier": {
+        "sourceIndex": 0,
+        "note": "Score 2/5 | Basis: heuristic reference prior (no cost evidence in retrieved text)"
+      }
+    },
+    "sources": [
+      {
+        "title": "CoCrMo-base Alloys for Dental Applications Obtained by Selective laser melting (SLM) and CAD/CAM Milling",
+        "url": "https://doi.org/10.1590/1980-5373-mr-2019-0599",
+        "doi": "10.1590/1980-5373-mr-2019-0599",
+        "note": "Authors: Claudinei dos Santos, Alexandre Fernandes Habibe, Bruno Galvão Simba, Jefferson Fabrício Cardoso Lins, Bruno Xavier de Freitas, Carlos Ângelo Nunes; Year: 2020; Source: OpenAlex"
+      },
+      {
+        "title": "The Effect of Design Parameters on Mechanical Characteristics of Porous CoCrMo Scaffold Manufactured by Additive Manufacturing",
+        "url": "https://doi.org/10.30880/jsmt.2021.01.01.006",
+        "doi": "10.30880/jsmt.2021.01.01.006",
+        "note": "Authors: Universiti Malaysia Pahang, Siti Rohaida Mohamed, Saiful Anwar Che Ghani, Universiti Malaysia Pahang, Worapoong Sawangsri, Muhammad Zakwan Azizi, Zauber Engineering Sdn Bhd; Year: 2021; Source: OpenAlex"
+      },
+      {
+        "title": "Mechanical properties and biocompatibility of various cobalt chromium dental alloys",
+        "url": "https://doi.org/10.1016/j.matchemphys.2023.127867",
+        "doi": "10.1016/j.matchemphys.2023.127867",
+        "note": "Authors: Anca Maria Fratila, Cristina Jiménez-Marcos, Julia Claudia Mirza Rosca, Adriana Săceleanu; Year: 2023; Source: OpenAlex"
+      }
+    ],
+    "isDemo": false
+  },
+  {
+    "name": "Hydroxyapatite",
+    "category": "ceramic",
+    "applications": [
+      "orthopedic"
+    ],
+    "strengthBasis": "compressive",
+    "properties": {
+      "yieldStrengthMPa": 109.17,
+      "elasticModulusGPa": 100,
+      "corrosionResistance": 3,
+      "biocompatibility": 5,
+      "costTier": 3
+    },
+    "provenance": {
+      "yieldStrengthMPa": {
+        "sourceIndex": 0,
+        "note": "Extracted metric: compressive. Evidence: The standard values for tensile strength were found to be within the range of 40-300 MPa, compressive strength was 400-900 MPa, while Elastic modulus was 80-120 GPa and fracture toughness was 0.6-1 MPa m 1/2 (Ramesh et al. in Ceram Int 44(9):10525-10530, 2018"
+      },
+      "elasticModulusGPa": {
+        "sourceIndex": 0,
+        "note": "Evidence: The standard values for tensile strength were found to be within the range of 40-300 MPa, compressive strength was 400-900 MPa, while Elastic modulus was 80-120 GPa and fracture toughness was 0.6-1 MPa m 1/2 (Ramesh et al. in Ceram Int 44(9):10525-10530, 2018; Landi et al. in J Eur Ceram S"
+      },
+      "corrosionResistance": {
+        "sourceIndex": 0,
+        "note": "Score 3/5 | Basis: heuristic reference prior (no corrosion evidence in retrieved text)"
+      },
+      "biocompatibility": {
+        "sourceIndex": 1,
+        "note": "Score 5/5 | Basis: keyword evidence (+6/-0) adjusting reference prior 5 | Evidence: Bioactivity was assessed via calcium/phosphorus (Ca/P) content analysis, while biodegradation and biocompatibility were tested using MTT (3-(4,5-dimethylthiazol-2-yl)-2,5-diphenyltetrazolium bromide) assays on MG63 o"
+      },
+      "costTier": {
+        "sourceIndex": 0,
+        "note": "Score 3/5 | Basis: heuristic reference prior (no cost evidence in retrieved text)"
+      }
+    },
+    "sources": [
+      {
+        "title": "Synthesis techniques, characterization and mechanical properties of natural derived hydroxyapatite scaffolds for bone implants: a review",
+        "url": "https://doi.org/10.1007/s42452-021-04795-y",
+        "doi": "10.1007/s42452-021-04795-y",
+        "note": "Authors: Obinna Anayo Osuchukwu, Abdu Salihi, Ibrahim Abdullahi, Bello Abdulkareem, Chinedu Sixtus Nwannenna; Year: 2021; Source: OpenAlex"
+      },
+      {
+        "title": "Enhanced Bone Orthopedic Dental Implants: Integrating Reduced Graphene Oxide with Chitosan and Hydroxyapatite",
+        "url": "https://doi.org/10.1142/s1793984425500011",
+        "doi": "10.1142/s1793984425500011",
+        "note": "Authors: Rethinam Senthil; Year: 2025; Source: OpenAlex"
+      }
+    ],
+    "isDemo": false
+  },
+  {
+    "name": "Nitinol (NiTi)",
+    "category": "metal alloy",
+    "applications": [
+      "orthopedic"
+    ],
+    "strengthBasis": "ultimate-tensile",
+    "properties": {
+      "yieldStrengthMPa": 582.5,
+      "elasticModulusGPa": 1,
+      "corrosionResistance": 4,
+      "biocompatibility": 4,
+      "costTier": 3
+    },
+    "provenance": {
+      "yieldStrengthMPa": {
+        "sourceIndex": 0,
+        "note": "Extracted metric: ultimate-tensile. Evidence: Microhardness increased from 282 to 380 HV with increasing build height, while tensile strength ranged from 550 to 615 MPa. (range 550-615, midpoint stored)"
+      },
+      "elasticModulusGPa": {
+        "sourceIndex": 1,
+        "note": "Evidence: The average elastic modulus was approximately 1 GPa for a porosity of 60 vol% and the average pore size of 100-500 µm."
+      },
+      "corrosionResistance": {
+        "sourceIndex": 0,
+        "note": "Score 4/5 | Basis: corrosion rate 0.013 mm/year | Evidence: Electrochemical testing measured a corrosion rate of 0.013 mm year -1 ."
+      },
+      "biocompatibility": {
+        "sourceIndex": 0,
+        "note": "Score 4/5 | Basis: cell viability 91.18% | Evidence: Hemolysis was below 1%, and MG-63 cell viability reached 91.18%."
+      },
+      "costTier": {
+        "sourceIndex": 0,
+        "note": "Score 3/5 | Basis: keyword evidence (low 2/high 0) adjusting reference prior 4 | Evidence: Wire arc additive manufacturing (WAAM) provides a cost-effective approach for fabricating NiTi alloys for biomedical applications."
+      }
+    },
+    "sources": [
+      {
+        "title": "Structure-property correlation study on biocompatibility of wire arc additively manufactured nitinol alloy",
+        "url": "https://doi.org/10.1016/j.isci.2026.116678",
+        "doi": "10.1016/j.isci.2026.116678",
+        "note": "Authors: M Kaviya, M. Vignesh, Sahil Gaba; Year: 2026; Source: OpenAlex"
+      },
+      {
+        "title": "Combustion Synthesis Porous Nitinol for Biomedical Applications",
+        "url": "https://doi.org/10.1155/2019/4307461",
+        "doi": "10.1155/2019/4307461",
+        "note": "Authors: Hokuto Aihara, J. Zider, Gary S. Fanton, Thomas W. Duerig; Year: 2019; Source: OpenAlex"
+      }
+    ],
+    "isDemo": false
+  },
+  {
+    "name": "PEEK",
+    "category": "polymer",
+    "applications": [
+      "orthopedic"
+    ],
+    "strengthBasis": "ultimate-tensile",
+    "properties": {
+      "yieldStrengthMPa": 95,
+      "elasticModulusGPa": 2.96,
+      "corrosionResistance": 5,
+      "biocompatibility": 5,
+      "costTier": 4
+    },
+    "provenance": {
+      "yieldStrengthMPa": {
+        "sourceIndex": 0,
+        "note": "Extracted metric: ultimate-tensile. Evidence: The AMP-PEEK composite demonstrates controlled degradation kinetics, with tensile strength progressively decreasing from 120 to 70 MPa over a 28-day period due to hydrolytic degradation, which aligns with its role as a bioresorbable material. (range 120-"
+      },
+      "elasticModulusGPa": {
+        "sourceIndex": 1,
+        "note": "Evidence: In fact, pure PEEK offers a maximum stress of 96.83 MPa, a modulus of 2.96 GPa and a strain of 54.9%, combining strength and elasticity."
+      },
+      "corrosionResistance": {
+        "sourceIndex": 0,
+        "note": "Score 5/5 | Basis: heuristic reference prior (no corrosion evidence in retrieved text)"
+      },
+      "biocompatibility": {
+        "sourceIndex": 0,
+        "note": "Score 5/5 | Basis: keyword evidence (+6/-0) adjusting reference prior 4 | Evidence: Despite their commendable mechanical properties and biocompatibility, the major limitation of PEEK implants is their low affinity to osseointegrate with the neighboring bone."
+      },
+      "costTier": {
+        "sourceIndex": 0,
+        "note": "Score 4/5 | Basis: heuristic reference prior (no cost evidence in retrieved text)"
+      }
+    },
+    "sources": [
+      {
+        "title": "Osseointegration of 3D-Printable Polyetheretherketone–Magnesium Phosphate Bioactive Composites for Craniofacial and Orthopedic Implants",
+        "url": "https://doi.org/10.1021/acsbiomaterials.4c01597",
+        "doi": "10.1021/acsbiomaterials.4c01597",
+        "note": "Authors: Surendrasingh Y. Sonaye, Renan Dal‐Fabbro, Marco C. Bottino, Prabaha Sikder; Year: 2025; Source: OpenAlex"
+      },
+      {
+        "title": "Tailoring the Mechanical and Thermal Properties of PEEK with Hydroxyapatite Addition for Enhanced Orthopedic Performance",
+        "url": "https://doi.org/10.1051/matecconf/202541403007",
+        "doi": "10.1051/matecconf/202541403007",
+        "note": "Authors: Mohamed Timoumi, Najoua Barhoumi, Amna Znaidi, Abderrahim Maazouz, Khalid Lamnawar; Year: 2025; Source: OpenAlex"
+      }
+    ],
+    "isDemo": false
+  },
+  {
+    "name": "Tantalum",
+    "category": "metal alloy",
+    "applications": [
+      "dental",
+      "orthopedic"
+    ],
+    "strengthBasis": "yield",
+    "properties": {
+      "yieldStrengthMPa": 548,
+      "elasticModulusGPa": 15.04,
+      "corrosionResistance": 5,
+      "biocompatibility": 5,
+      "costTier": 5
+    },
+    "provenance": {
+      "yieldStrengthMPa": {
+        "sourceIndex": 0,
+        "note": "Extracted metric: yield. Evidence: Results: The mechanical property test results were that the Tensile Strength, Yield Strength, Elongation, and Vickers hardness of TaNb40 implant was 548 ± 50MPa, 420 ± 30MPa, 40%, and 425HV, respectively, manifesting the two indicators met the requirements of denta"
+      },
+      "elasticModulusGPa": {
+        "sourceIndex": 1,
+        "note": "Evidence: Upon addition of tantalum to titanium, tensile test results showed the Young's modulus of SLM-produced Ti-Ta alloy was reduced to a value of 74.75 ± 5.30 GPa as compared to SLM-produced commercially pure titanium (cpTi) (107.46 ± 1.21 GPa) and Ti-6Al-4V (119.06 ± 13.40 GPa)."
+      },
+      "corrosionResistance": {
+        "sourceIndex": 0,
+        "note": "Score 5/5 | Basis: heuristic reference prior (no corrosion evidence in retrieved text)"
+      },
+      "biocompatibility": {
+        "sourceIndex": 0,
+        "note": "Score 5/5 | Basis: keyword evidence (+4/-1) adjusting reference prior 5 | Evidence: Its mechanical properties in vitro and the biocompatibility by utilizing human Oral Mucosa Fibroblasts (hOMF) were studied."
+      },
+      "costTier": {
+        "sourceIndex": 0,
+        "note": "Score 5/5 | Basis: heuristic reference prior (no cost evidence in retrieved text)"
+      }
+    },
+    "sources": [
+      {
+        "title": "Study on Mechanical Property and Biocompatibility in Vitro of 3D Printing Tantalum- Niobium Alloy Implants.",
+        "url": "https://doi.org/10.21203/rs.3.rs-249911/v1",
+        "doi": "10.21203/rs.3.rs-249911/v1",
+        "note": "Authors: Huiling Li, Jian Zhang, Zhigang Yao, Junhui Huang; Year: 2021; Source: OpenAlex"
+      },
+      {
+        "title": "Selective laser melting of titanium-tantalum : microstructure and mechanical properties",
+        "url": "https://openalex.org/W2298375843",
+        "note": "Authors: Joan Clara Si Yu Chen; Year: 2015; Source: OpenAlex"
+      },
+      {
+        "title": "Porous silicon carbide coated with tantalum as potential material for bone implants",
+        "url": "https://doi.org/10.1093/rb/rbaa021",
+        "doi": "10.1093/rb/rbaa021",
+        "note": "Authors: Zhijie Ma, Jingyu Li, Fang Cao, Jiahui Yang, Rong Liu, Dewei Zhao; Year: 2020; Source: OpenAlex"
+      },
+      {
+        "title": "Porous Tantalum vs. Titanium Implants: Enhanced Mineralized Matrix Formation after Stem Cells Proliferation and Differentiation",
+        "url": "https://doi.org/10.3390/jcm9113657",
+        "doi": "10.3390/jcm9113657",
+        "note": "Authors: Sofia Silvia Piglionico, Julie Bousquet, Naveen Fatima, Matthieu Renaud, Pierre-Yves Collart-Dutilleul, Philippe Bousquet; Year: 2020; Source: OpenAlex"
+      },
+      {
+        "title": "Tantalum Nitride-Decorated Titanium with Enhanced Resistance to Microbiologically Induced Corrosion and Mechanical Property for Dental Application",
+        "url": "https://doi.org/10.1371/journal.pone.0130774",
+        "doi": "10.1371/journal.pone.0130774",
+        "note": "Authors: Yifei Zhang, Yunfei Zheng, Yongliang Li, Lixin Wang, Yanjie Bai, Qiang Zhao, Xiaoling Xiong, Yan Cheng; Year: 2015; Source: OpenAlex"
+      }
+    ],
+    "isDemo": false
+  },
+  {
+    "name": "Ti-13Nb-13Zr",
+    "category": "metal alloy",
+    "applications": [
+      "dental"
+    ],
+    "strengthBasis": "yield",
+    "properties": {
+      "yieldStrengthMPa": 950,
+      "elasticModulusGPa": 85,
+      "corrosionResistance": 5,
+      "biocompatibility": 5,
+      "costTier": 4
+    },
+    "provenance": {
+      "yieldStrengthMPa": {
+        "sourceIndex": 0,
+        "note": "Extracted metric: yield. Evidence: By adjusting different phase volume fractions, a wide range of mechanical properties can be realized, especially Young's modulus between 50 and 90 GPa at a yield strength exceeding 950 MPa making it an ideal material for dental implants and abutments."
+      },
+      "elasticModulusGPa": {
+        "sourceIndex": 0,
+        "note": "Evidence: By adjusting different phase volume fractions, a wide range of mechanical properties can be realized, especially Young's modulus between 50 and 90 GPa at a yield strength exceeding 950 MPa making it an ideal material for dental implants and abutments."
+      },
+      "corrosionResistance": {
+        "sourceIndex": 1,
+        "note": "Score 5/5 | Basis: keyword evidence (+1/-0) adjusting reference prior 5 | Evidence: Biomaterials used for bone implants should be characterized by good corrosion resistance, appropriate mechanical and electrical properties, high metallurgical quality, biocompatibility, abrasion resistance, and relat"
+      },
+      "biocompatibility": {
+        "sourceIndex": 1,
+        "note": "Score 5/5 | Basis: keyword evidence (+3/-0) adjusting reference prior 5 | Evidence: Biomaterials used for bone implants should be characterized by good corrosion resistance, appropriate mechanical and electrical properties, high metallurgical quality, biocompatibility, abrasion resistance, and relat"
+      },
+      "costTier": {
+        "sourceIndex": 0,
+        "note": "Score 4/5 | Basis: heuristic reference prior (no cost evidence in retrieved text)"
+      }
+    },
+    "sources": [
+      {
+        "title": "Nanostructured Ti–13Nb–13Zr for dental implant applications produced by severe plastic deformation",
+        "url": "https://doi.org/10.1557/s43578-022-00587-1",
+        "doi": "10.1557/s43578-022-00587-1",
+        "note": "Authors: Lina Klinge, Carsten Siemers, Lukas Kluy, Peter Groche; Year: 2022; Source: OpenAlex"
+      },
+      {
+        "title": "The Effect of TiN Coating on the Physicochemical Properties of Ti-13Nb-13Zr Alloy for Biomedical Applications",
+        "url": "https://doi.org/10.1021/acs.langmuir.5c00928",
+        "doi": "10.1021/acs.langmuir.5c00928",
+        "note": "Authors: Julia Lisoń, Anna Taratuta, Karolina Wilk, Julia Kolasa, Magdalena Antonowicz, Zbigniew Kazimierz Paszenda, W. Walke, SERAP GÜMÜŞ; Year: 2025; Source: OpenAlex"
+      },
+      {
+        "title": "Nanostructured Ti-13Nb-13Zr alloy for implant application—material scientific, technological, and biological aspects",
+        "url": "https://doi.org/10.3389/fbioe.2023.1255947",
+        "doi": "10.3389/fbioe.2023.1255947",
+        "note": "Authors: Lina Klinge, Lukas Kluy, Christopher Spiegel, Carsten Siemers, Peter Groche, Débora Cristina Coraça-Huber; Year: 2023; Source: OpenAlex"
+      }
+    ],
+    "isDemo": false
+  },
+  {
+    "name": "Ti-15Zr (Roxolid)",
+    "category": "metal alloy",
+    "applications": [
+      "orthopedic"
+    ],
+    "strengthBasis": "yield",
+    "properties": {
+      "yieldStrengthMPa": 804.7,
+      "elasticModulusGPa": 103,
+      "corrosionResistance": 5,
+      "biocompatibility": 5,
+      "costTier": 4
+    },
+    "provenance": {
+      "yieldStrengthMPa": {
+        "sourceIndex": 0,
+        "note": "Extracted metric: yield. Evidence: Ti-15Zr-5.5Cu alloys were fabricated via vacuum self-consumable arc melting, yielding a yield strength of 780 ± 10 MPa and tensile strength of 845 ± 8 MPa, indicating excellent tensile properties and plasticity."
+      },
+      "elasticModulusGPa": {
+        "sourceIndex": 1,
+        "note": "Evidence: Young's modulus of the Roxolid© implant was around 103 GPa, and the Poisson coefficient was around 0.33."
+      },
+      "corrosionResistance": {
+        "sourceIndex": 0,
+        "note": "Score 5/5 | Basis: keyword evidence (+2/-0) adjusting reference prior 5 | Evidence: Electrochemical tests in artificial saliva, with and without 200 μM H 2 O 2 , revealed superior corrosion resistance, with a charge transfer resistance (Rip) reaching 29.2 × 10 5 Ω·cm 2 (in standard saliva) and 52.59"
+      },
+      "biocompatibility": {
+        "sourceIndex": 1,
+        "note": "Score 5/5 | Basis: keyword evidence (+4/-0) adjusting reference prior 5 | Evidence: The objective of the study is to characterise the mechanical properties of Ti-15Zr binary alloy dental implants and to describe their biomechanical behaviour as well as their osseointegration capacity compared with t"
+      },
+      "costTier": {
+        "sourceIndex": 2,
+        "note": "Score 4/5 | Basis: heuristic reference prior (no cost evidence in retrieved text)"
+      }
+    },
+    "sources": [
+      {
+        "title": "Ti-15Zr-5.5Cu: A dental titanium alloy with robust antibacterial activity and superior corrosion resistance",
+        "url": "https://doi.org/10.1016/j.isci.2026.115499",
+        "doi": "10.1016/j.isci.2026.115499",
+        "note": "Authors: Nan Shi, Diaofeng Li, Jingyu Tan, Yingfei Chen, Zining Cui, Qiang Wang, Chunguang G. Bai, Lin Wu; Year: 2026; Source: OpenAlex"
+      },
+      {
+        "title": "Mechanical Characterisation and Biomechanical and Biological Behaviours of Ti-Zr Binary-Alloy Dental Implants",
+        "url": "https://doi.org/10.1155/2017/2785863",
+        "doi": "10.1155/2017/2785863",
+        "note": "Authors: Aritza Brizuela‐Velasco, Esteban Pérez-Pevida, Antonio Jiménez-Garrudo, Javier Gil, José María Manero, Miquel Punset, David Chávarri‐Prado, Markel Diéguez-Pereira; Year: 2017; Source: OpenAlex"
+      },
+      {
+        "title": "Shot peening-induced strengthening mechanism regulation and strength-ductility synergy in powder metallurgy Ti-15Zr alloy",
+        "url": "https://doi.org/10.1016/j.jmrt.2026.09.156",
+        "doi": "10.1016/j.jmrt.2026.09.156",
+        "note": "Authors: Shenghang Xu, Yiye Pan, Shaoqi Jia, Minghao Huang, Chao Ding, Ao Fu, Xin Yang, Huan Qi; Year: 2026; Source: OpenAlex"
+      },
+      {
+        "title": "On the mechanical biocompatibility of Ti-15Zr-based alloys for potential use as load-bearing implants",
+        "url": "https://doi.org/10.1016/j.jmrt.2019.11.051",
+        "doi": "10.1016/j.jmrt.2019.11.051",
+        "note": "Authors: Diego Rafael Nespeque Corrêa, Luís Augusto Rocha, Tatiani Ayako Goto Donato, Karolyne dos Santos Jorge Sousa, Carlos Roberto Grandini, Conrado Ramos Moreira Afonso, Hisashi Doi, Yusuke Tsutsumi; Year: 2019; Source: OpenAlex"
+      },
+      {
+        "title": "Engineering strength-ductility balance in Ti-15Zr alloy with corrosion resistance",
+        "url": "https://doi.org/10.1016/j.matdes.2026.116846",
+        "doi": "10.1016/j.matdes.2026.116846",
+        "note": "Authors: Tao Jiang, Haochen Wu, Xinjiao Wang, Xiaohong Chen, Shaoli Fu, Feng Du, Ping Liu; Year: 2026; Source: OpenAlex"
+      }
+    ],
+    "isDemo": false
+  },
+  {
+    "name": "Ti-6Al-4V",
+    "category": "metal alloy",
+    "applications": [
+      "orthopedic"
+    ],
+    "strengthBasis": "yield",
+    "properties": {
+      "yieldStrengthMPa": 97.5,
+      "elasticModulusGPa": 51.25,
+      "corrosionResistance": 5,
+      "biocompatibility": 5,
+      "costTier": 3
+    },
+    "provenance": {
+      "yieldStrengthMPa": {
+        "sourceIndex": 0,
+        "note": "Extracted metric: yield. Evidence: Rhombic dodecahedron structures exhibited Young's modulus of 1.3-3.7 GPa and apparent yield strength of 41-154 MPa, exceeding those of Voronoi structures (0.9-2.6 GPa and 19-99 MPa, respectively). (range 41-154, midpoint stored)"
+      },
+      "elasticModulusGPa": {
+        "sourceIndex": 0,
+        "note": "Evidence: Rhombic dodecahedron structures exhibited Young's modulus of 1.3-3.7 GPa and apparent yield strength of 41-154 MPa, exceeding those of Voronoi structures (0.9-2.6 GPa and 19-99 MPa, respectively). (range 1.3-3.7, midpoint stored)"
+      },
+      "corrosionResistance": {
+        "sourceIndex": 1,
+        "note": "Score 5/5 | Basis: keyword evidence (+6/-0) adjusting reference prior 5 | Evidence: The high specific strength, good corrosion resistance, and great biocompatibility make titanium and its alloys the ideal materials for biomedical metallic implants."
+      },
+      "biocompatibility": {
+        "sourceIndex": 1,
+        "note": "Score 5/5 | Basis: keyword evidence (+6/-2) adjusting reference prior 4 | Evidence: The high specific strength, good corrosion resistance, and great biocompatibility make titanium and its alloys the ideal materials for biomedical metallic implants."
+      },
+      "costTier": {
+        "sourceIndex": 0,
+        "note": "Score 3/5 | Basis: heuristic reference prior (no cost evidence in retrieved text)"
+      }
+    },
+    "sources": [
+      {
+        "title": "Parametric design of LPBF Ti-6Al-4V rhombic dodecahedron and Voronoi lattice structures for potential orthopedic applications",
+        "url": "https://doi.org/10.1108/rpj-05-2026-0274",
+        "doi": "10.1108/rpj-05-2026-0274",
+        "note": "Authors: Artem Tvorogov, Nikita Vostrikov, Stanislav Chernyshikhin, Konstantin Lukashevich, Vadim Sheremetyev; Year: 2026; Source: OpenAlex"
+      },
+      {
+        "title": "Passive Layers and Corrosion Resistance of Biomedical Ti-6Al-4V and β-Ti Alloys",
+        "url": "https://doi.org/10.3390/coatings11050487",
+        "doi": "10.3390/coatings11050487",
+        "note": "Authors: Patrizia Bocchetta, Liang‐Yu Chen, Juliana Dias Corpa Tardelli, Andréa Cândido dos Reis, Facundo Almeraya-Calderón, Paola Leo; Year: 2021; Source: OpenAlex"
+      },
+      {
+        "title": "Selective laser melting of titanium-tantalum : microstructure and mechanical properties",
+        "url": "https://openalex.org/W2298375843",
+        "note": "Authors: Joan Clara Si Yu Chen; Year: 2015; Source: OpenAlex"
+      },
+      {
+        "title": "Nanostructured Ti-13Nb-13Zr alloy for implant application—material scientific, technological, and biological aspects",
+        "url": "https://doi.org/10.3389/fbioe.2023.1255947",
+        "doi": "10.3389/fbioe.2023.1255947",
+        "note": "Authors: Lina Klinge, Lukas Kluy, Christopher Spiegel, Carsten Siemers, Peter Groche, Débora Cristina Coraça-Huber; Year: 2023; Source: OpenAlex"
+      }
+    ],
+    "isDemo": false
+  },
+  {
+    "name": "UHMWPE",
+    "category": "polymer",
+    "applications": [
+      "orthopedic"
+    ],
+    "strengthBasis": "yield",
+    "properties": {
+      "yieldStrengthMPa": 23.66,
+      "elasticModulusGPa": 1.48,
+      "corrosionResistance": 5,
+      "biocompatibility": 4,
+      "costTier": 2
+    },
+    "provenance": {
+      "yieldStrengthMPa": {
+        "sourceIndex": 0,
+        "note": "Extracted metric: yield. Evidence: The final test results of the tensile strength: CM and RE have yield strength value of 23.66 MPa and 25.25 MPa, respectively."
+      },
+      "elasticModulusGPa": {
+        "sourceIndex": 1,
+        "note": "Evidence: The tensile test instrument was utilized to determine elastic modulus of the samples and their elastic modulus were raised from 1050 to 1900 MPa with higher HAp reinforcement. (range 1050-1900, midpoint stored)"
+      },
+      "corrosionResistance": {
+        "sourceIndex": 0,
+        "note": "Score 5/5 | Basis: heuristic reference prior (no corrosion evidence in retrieved text)"
+      },
+      "biocompatibility": {
+        "sourceIndex": 0,
+        "note": "Score 4/5 | Basis: heuristic reference prior (no biocompatibility evidence in retrieved text)"
+      },
+      "costTier": {
+        "sourceIndex": 0,
+        "note": "Score 2/5 | Basis: heuristic reference prior (no cost evidence in retrieved text)"
+      }
+    },
+    "sources": [
+      {
+        "title": "A comparison between mechanical properties of UHMWPE from ram extrusion process and UHMWPE from compression molding process for a hip joint liner",
+        "url": "https://doi.org/10.1088/1757-899x/432/1/012007",
+        "doi": "10.1088/1757-899x/432/1/012007",
+        "note": "Authors: Muhammad Sigit Wahyudi, Yudhanto Putra, S Arrohman, J. Jamari, Rifky Ismail; Year: 2018; Source: OpenAlex"
+      },
+      {
+        "title": "An Investigation on UHMWPE-HAp Composites Manufactured by Solution-Gelation Method",
+        "url": "https://doi.org/10.16984/saufenbilder.396984",
+        "doi": "10.16984/saufenbilder.396984",
+        "note": "Authors: Gözde Celebi Efe, İ. Altınsoy, Serbülent Türk, C. Bindal; Year: 2020; Source: OpenAlex"
+      }
+    ],
+    "isDemo": false
+  },
+  {
+    "name": "Zn alloy",
+    "category": "metal alloy",
+    "applications": [
+      "orthopedic"
+    ],
+    "strengthBasis": "ultimate-tensile",
+    "properties": {
+      "yieldStrengthMPa": 251.5,
+      "elasticModulusGPa": 1.74,
+      "corrosionResistance": 3,
+      "biocompatibility": 3,
+      "costTier": 2
+    },
+    "provenance": {
+      "yieldStrengthMPa": {
+        "sourceIndex": 0,
+        "note": "Extracted metric: ultimate-tensile. Evidence: This method remarkably boosts the alloy's ultimate tensile strengths from 163 MPa of cast to 465 MPa of RS-3, while the ductility improved from 2 to 27.8%., satisfying bone implant specifications."
+      },
+      "elasticModulusGPa": {
+        "sourceIndex": 0,
+        "note": "Evidence: The results show that the addition of 0.1 wt% Mn to Zn-0.8Li significantly improves the mechanical properties, achieving a yield strength of 28.4 ± 0.70 MPa and an elastic modulus of 1.74 ± 0.17 GPa."
+      },
+      "corrosionResistance": {
+        "sourceIndex": 0,
+        "note": "Score 4/5 | Basis: keyword evidence (+2/-0) adjusting reference prior 3 | Evidence: Regarding biological performance, as-swaged Zn-Mg alloys demonstrate superior cellular compatibility and bone-forming potential relative to inert titanium."
+      },
+      "biocompatibility": {
+        "sourceIndex": 0,
+        "note": "Score 4/5 | Basis: keyword evidence (+1/-1) adjusting reference prior 4 | Evidence: To solve the challenges of pure Zn scaffolds, including poor mechanical properties, slow corrosion rates, and limited biocompatibility, porous Zn-0.8Li-xMn (x = 0.1, 0.4 and 0.8) scaffolds with a porosity of 70% are "
+      },
+      "costTier": {
+        "sourceIndex": 0,
+        "note": "Score 2/5 | Basis: heuristic reference prior (no cost evidence in retrieved text)"
+      }
+    },
+    "sources": [
+      {
+        "title": "The Effect of Mn Content on the Mechanical and Degradation Properties of Porous Zn–Li Alloy Scaffolds",
+        "url": "https://doi.org/10.1002/adem.202500402",
+        "doi": "10.1002/adem.202500402",
+        "note": "Authors: Pengnan Jiang, Shaodong Liu, Leiting Yu, Zhe Li, Wei Li, Minfang Chen; Year: 2025; Source: OpenAlex"
+      },
+      {
+        "title": "Substantial Improvement in Mechanical Properties and Anti‐corrosion Properties of Rolled Zn–Mg–Sr Alloys as an Orthopedic Implant",
+        "url": "https://doi.org/10.1002/adem.202400980",
+        "doi": "10.1002/adem.202400980",
+        "note": "Authors: Haonan Zhang, GuiYing Liu, Jing Feng, Biru Liang, Songsong Wu; Year: 2024; Source: OpenAlex"
+      },
+      {
+        "title": "Substantial improvement of mechanical properties of Zn–Mg alloys to orthopedic implants via rotary swaging",
+        "url": "https://doi.org/10.1038/s41598-025-15689-z",
+        "doi": "10.1038/s41598-025-15689-z",
+        "note": "Authors: Qing Zhao, Zonghai Liu, Tuquan Zheng, Long Zhang, Jin Li, Xiaochuan Li, Yu Cai; Year: 2025; Source: OpenAlex"
+      },
+      {
+        "title": "Mechanical Properties, Degradation Behavior, and Cytocompatibility of Zn–Mg–Graphene Nanoplatelets Composite for Orthopedic‐Implant Applications",
+        "url": "https://doi.org/10.1002/adem.202301293",
+        "doi": "10.1002/adem.202301293",
+        "note": "Authors: Humayun Kabir, Jixing Lin, Khurram S. Munir, Cuié Wen, Paul Wright, Yuncang Li; Year: 2023; Source: OpenAlex"
+      }
+    ],
+    "isDemo": false
+  }
+]

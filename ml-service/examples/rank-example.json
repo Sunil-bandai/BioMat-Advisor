@@ -1,0 +1,17 @@
+{
+  "candidates": [
+    {
+      "materialId": "a",
+      "name": "Example A",
+      "strengthBasis": "yield",
+      "properties": { "yieldStrengthMPa": 3, "elasticModulusGPa": 100, "corrosionResistance": 5, "biocompatibility": 5, "costTier": 3 }
+    },
+    {
+      "materialId": "b",
+      "name": "Example B",
+      "strengthBasis": "yield",
+      "properties": { "yieldStrengthMPa": 4, "elasticModulusGPa": 100, "corrosionResistance": 5, "biocompatibility": 5, "costTier": 4 }
+    }
+  ],
+  "weights": { "yieldStrengthMPa": 3, "elasticModulusGPa": 0, "corrosionResistance": 0, "biocompatibility": 0, "costTier": 1 }
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "name": "FILL: material name as used in the source",
+    "category": "metal alloy",
+    "applications": ["orthopedic"],
+    "strengthBasis": "yield",
+    "properties": {
+      "yieldStrengthMPa": null,
+      "elasticModulusGPa": null,
+      "corrosionResistance": null,
+      "biocompatibility": null,
+      "costTier": null
+    },
+    "provenance": {
+      "yieldStrengthMPa": { "sourceIndex": 0, "note": "FILL: condition (e.g. annealed) and table or page" },
+      "elasticModulusGPa": { "sourceIndex": 0, "note": "FILL" },
+      "corrosionResistance": { "sourceIndex": 0, "note": "FILL: the cited statement the score is based on" },
+      "biocompatibility": { "sourceIndex": 0, "note": "FILL: the cited statement the score is based on" },
+      "costTier": { "sourceIndex": 0, "note": "FILL: the cited cost statement" }
+    },
+    "sources": [
+      {
+        "title": "FILL: paper or standard title",
+        "doi": "FILL: 10.xxxx/xxxxx (or use url instead)",
+        "note": "FILL: authors, year"
+      }
+    ]
+  }
+]
